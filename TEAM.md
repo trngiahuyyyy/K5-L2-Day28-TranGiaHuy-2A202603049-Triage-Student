@@ -1,11 +1,11 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: Cá nhân — Trần Gia Huy (3049)
+- Mã nhóm dùng cho evalkit và giao diện: `3049`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Trần Gia Huy | 2A202603049 | P1, P2, P3, P4, P5 (Làm cá nhân — kiêm toàn bộ vai trò) | Toàn bộ T1–T6 (`TEAM.md`, `metrics_repro.md`, `slices.md`, `sample40.json`, `triage.json`, `fixes.csv`, `group_report.md`, `2A202603049_TranGiaHuy.md`, `decision.md`, `present.pdf`), phần nâng cao (`cvat_features.md`, `src/tinh-nang/`) và Exit ticket |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
